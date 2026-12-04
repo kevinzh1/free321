@@ -4,31 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - zhcxh
+- name: 🇹🇷 土耳其 (Turkey) 01 - zhcxh
   type: vless
-  server: 45.142.189.98
+  server: 91.98.106.41
   port: 443
-  uuid: 8e898e7b-158d-4505-a490-8e7ee8a81767
+  uuid: 93e81c90-4691-4001-85d1-1f04706f0da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.iran-technology.com
-  network: ws
-  ws-opts:
-    path: /ZxCvBnM!2345qWeRtYui1EN
-    headers:
-      Host: www.iran-technology.com
+  servername: static.9.249.109.65.clients.your-server.de
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - zhcxh
+  - 🇹🇷 土耳其 (Turkey) 01 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - zhcxh
+  - 🇹🇷 土耳其 (Turkey) 01 - zhcxh
 rules:
 - MATCH,PROXIES
