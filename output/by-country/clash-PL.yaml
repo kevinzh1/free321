@@ -36,6 +36,27 @@ proxies:
   client-fingerprint: chrome
 - name: 🇵🇱 PL 04 - zhcxh
   type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - zhcxh
+  type: vless
+  server: 84.75.64.244
+  port: 443
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 06 - zhcxh
+  type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
@@ -43,7 +64,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - zhcxh
+- name: 🇵🇱 PL 07 - zhcxh
   type: vless
   server: 144.31.171.12
   port: 443
@@ -62,6 +83,8 @@ proxy-groups:
   - 🇵🇱 PL 03 - zhcxh
   - 🇵🇱 PL 04 - zhcxh
   - 🇵🇱 PL 05 - zhcxh
+  - 🇵🇱 PL 06 - zhcxh
+  - 🇵🇱 PL 07 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +95,7 @@ proxy-groups:
   - 🇵🇱 PL 03 - zhcxh
   - 🇵🇱 PL 04 - zhcxh
   - 🇵🇱 PL 05 - zhcxh
+  - 🇵🇱 PL 06 - zhcxh
+  - 🇵🇱 PL 07 - zhcxh
 rules:
 - MATCH,PROXIES
