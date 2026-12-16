@@ -1,0 +1,122 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇳🇵 NP 01 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.6
+- name: 🇳🇵 NP 02 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 03 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 04 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.6
+- name: 🇳🇵 NP 05 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 06 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 07 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 08 - zhcxh
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇳🇵 NP 01 - zhcxh
+  - 🇳🇵 NP 02 - zhcxh
+  - 🇳🇵 NP 03 - zhcxh
+  - 🇳🇵 NP 04 - zhcxh
+  - 🇳🇵 NP 05 - zhcxh
+  - 🇳🇵 NP 06 - zhcxh
+  - 🇳🇵 NP 07 - zhcxh
+  - 🇳🇵 NP 08 - zhcxh
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇳🇵 NP 01 - zhcxh
+  - 🇳🇵 NP 02 - zhcxh
+  - 🇳🇵 NP 03 - zhcxh
+  - 🇳🇵 NP 04 - zhcxh
+  - 🇳🇵 NP 05 - zhcxh
+  - 🇳🇵 NP 06 - zhcxh
+  - 🇳🇵 NP 07 - zhcxh
+  - 🇳🇵 NP 08 - zhcxh
+rules:
+- MATCH,PROXIES
