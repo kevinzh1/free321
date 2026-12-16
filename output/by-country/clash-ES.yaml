@@ -5,13 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - zhcxh
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 80.174.120.17
+- name: 🇪🇸 西班牙 (Spain) 02 - zhcxh
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 80.174.120.17
+- name: 🇪🇸 西班牙 (Spain) 03 - zhcxh
   type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 02 - zhcxh
+- name: 🇪🇸 西班牙 (Spain) 04 - zhcxh
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -30,6 +52,8 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01 - zhcxh
   - 🇪🇸 西班牙 (Spain) 02 - zhcxh
+  - 🇪🇸 西班牙 (Spain) 03 - zhcxh
+  - 🇪🇸 西班牙 (Spain) 04 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +61,7 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 (Spain) 01 - zhcxh
   - 🇪🇸 西班牙 (Spain) 02 - zhcxh
+  - 🇪🇸 西班牙 (Spain) 03 - zhcxh
+  - 🇪🇸 西班牙 (Spain) 04 - zhcxh
 rules:
 - MATCH,PROXIES
