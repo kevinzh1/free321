@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - zhcxh"
+        "🇱🇹 LT 01 - zhcxh",
+        "🇱🇹 LT 02 - zhcxh",
+        "🇱🇹 LT 03 - zhcxh",
+        "🇱🇹 LT 04 - zhcxh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - zhcxh"
+        "🇱🇹 LT 01 - zhcxh",
+        "🇱🇹 LT 02 - zhcxh",
+        "🇱🇹 LT 03 - zhcxh",
+        "🇱🇹 LT 04 - zhcxh"
       ],
       "url": "https://www.google.com/generate_204"
     },
