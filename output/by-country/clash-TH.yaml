@@ -5,16 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - zhcxh
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 02 - zhcxh
   type: vmess
   server: 158.173.247.130
@@ -36,20 +38,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 04 - zhcxh
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+  servername: ''
 - name: 🇹🇭 TH 05 - zhcxh
   type: vmess
   server: 158.173.247.130
@@ -62,6 +62,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 06 - zhcxh
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 07 - zhcxh
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -72,14 +79,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 07 - zhcxh
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇭 TH 08 - zhcxh
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 09 - zhcxh
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 10 - zhcxh
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -103,6 +125,8 @@ proxy-groups:
   - 🇹🇭 TH 06 - zhcxh
   - 🇹🇭 TH 07 - zhcxh
   - 🇹🇭 TH 08 - zhcxh
+  - 🇹🇭 TH 09 - zhcxh
+  - 🇹🇭 TH 10 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -116,5 +140,7 @@ proxy-groups:
   - 🇹🇭 TH 06 - zhcxh
   - 🇹🇭 TH 07 - zhcxh
   - 🇹🇭 TH 08 - zhcxh
+  - 🇹🇭 TH 09 - zhcxh
+  - 🇹🇭 TH 10 - zhcxh
 rules:
 - MATCH,PROXIES
