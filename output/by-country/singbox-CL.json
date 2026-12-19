@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 CL 01 - zhcxh"
+        "🇨🇱 CL 01 - zhcxh",
+        "🇨🇱 CL 02 - zhcxh",
+        "🇨🇱 CL 03 - zhcxh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 CL 01 - zhcxh"
+        "🇨🇱 CL 01 - zhcxh",
+        "🇨🇱 CL 02 - zhcxh",
+        "🇨🇱 CL 03 - zhcxh"
       ],
       "url": "https://www.google.com/generate_204"
     },

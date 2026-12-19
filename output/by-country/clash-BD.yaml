@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - zhcxh
   type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 02 - zhcxh
-  type: vmess
   server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,6 +15,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 02 - zhcxh
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 03 - zhcxh
   type: vmess
   server: 155.117.215.15
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 04 - zhcxh
   type: vmess
   server: 155.117.215.15
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 05 - zhcxh
   type: vmess
   server: 155.117.215.15
@@ -58,30 +58,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇧🇩 BD 06 - zhcxh
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 07 - zhcxh
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 08 - zhcxh
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -92,7 +70,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 09 - zhcxh
+- name: 🇧🇩 BD 07 - zhcxh
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 08 - zhcxh
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -103,6 +88,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇩 BD 09 - zhcxh
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 10 - zhcxh
   type: vmess
   server: 155.117.215.15
@@ -115,12 +111,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 11 - zhcxh
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 12 - zhcxh
   type: vmess
   server: 155.117.215.15
@@ -131,7 +131,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 13 - zhcxh
   type: vmess
   server: 155.117.215.8
@@ -144,13 +144,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 14 - zhcxh
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 15 - zhcxh
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -160,8 +153,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇩 BD 16 - zhcxh
+  servername: ''
+- name: 🇧🇩 BD 15 - zhcxh
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -192,7 +185,6 @@ proxy-groups:
   - 🇧🇩 BD 13 - zhcxh
   - 🇧🇩 BD 14 - zhcxh
   - 🇧🇩 BD 15 - zhcxh
-  - 🇧🇩 BD 16 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -213,6 +205,5 @@ proxy-groups:
   - 🇧🇩 BD 13 - zhcxh
   - 🇧🇩 BD 14 - zhcxh
   - 🇧🇩 BD 15 - zhcxh
-  - 🇧🇩 BD 16 - zhcxh
 rules:
 - MATCH,PROXIES

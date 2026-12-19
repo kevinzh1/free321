@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 04 - zhcxh
   type: vmess
   server: 87.229.48.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 05 - zhcxh
   type: vmess
   server: 87.229.48.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 07 - zhcxh
   type: vmess
   server: 87.229.48.6
@@ -80,8 +80,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇩 ID 08 - zhcxh
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇩 ID 09 - zhcxh
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -91,8 +98,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 09 - zhcxh
+  servername: ''
+- name: 🇮🇩 ID 10 - zhcxh
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -117,6 +124,7 @@ proxy-groups:
   - 🇮🇩 ID 07 - zhcxh
   - 🇮🇩 ID 08 - zhcxh
   - 🇮🇩 ID 09 - zhcxh
+  - 🇮🇩 ID 10 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +139,6 @@ proxy-groups:
   - 🇮🇩 ID 07 - zhcxh
   - 🇮🇩 ID 08 - zhcxh
   - 🇮🇩 ID 09 - zhcxh
+  - 🇮🇩 ID 10 - zhcxh
 rules:
 - MATCH,PROXIES
