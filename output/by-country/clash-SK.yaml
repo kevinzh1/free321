@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - zhcxh
   type: vmess
-  server: 178.83.150.8
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: None
 - name: 🇸🇰 SK 03 - zhcxh
   type: vmess
-  server: 178.83.150.6
-  port: 11371
+  server: 178.83.150.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -38,6 +38,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 04 - zhcxh
+  type: ss
+  server: 217.79.119.67
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇰 SK 05 - zhcxh
   type: vmess
   server: 178.83.150.6
   port: 11371
@@ -48,14 +55,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 05 - zhcxh
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇸🇰 SK 06 - zhcxh
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 07 - zhcxh
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 08 - zhcxh
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -77,6 +99,8 @@ proxy-groups:
   - 🇸🇰 SK 04 - zhcxh
   - 🇸🇰 SK 05 - zhcxh
   - 🇸🇰 SK 06 - zhcxh
+  - 🇸🇰 SK 07 - zhcxh
+  - 🇸🇰 SK 08 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -88,5 +112,7 @@ proxy-groups:
   - 🇸🇰 SK 04 - zhcxh
   - 🇸🇰 SK 05 - zhcxh
   - 🇸🇰 SK 06 - zhcxh
+  - 🇸🇰 SK 07 - zhcxh
+  - 🇸🇰 SK 08 - zhcxh
 rules:
 - MATCH,PROXIES
