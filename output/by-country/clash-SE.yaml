@@ -5,108 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - zhcxh
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 02 - zhcxh
-  type: vmess
-  server: 151.247.88.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇸🇪 SE 03 - zhcxh
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 04 - zhcxh
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - zhcxh
-  type: vmess
-  server: 151.247.88.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.80
-- name: 🇸🇪 SE 06 - zhcxh
-  type: vmess
-  server: 151.247.88.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 07 - zhcxh
-  type: vmess
-  server: 151.247.88.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 08 - zhcxh
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 09 - zhcxh
-  type: vmess
-  server: 151.247.88.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.51
-- name: 🇸🇪 SE 10 - zhcxh
-  type: vmess
-  server: 151.247.88.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 11 - zhcxh
   type: vmess
   server: 62.93.166.174
   port: 1270
@@ -117,69 +29,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 12 - zhcxh
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 13 - zhcxh
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 14 - zhcxh
+- name: 🇸🇪 SE 04 - zhcxh
   type: ss
-  server: 45.159.13.18
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 15 - zhcxh
-  type: vmess
-  server: 62.93.166.169
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 05 - zhcxh
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 16 - zhcxh
-  type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 17 - zhcxh
-  type: vmess
-  server: 151.247.88.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 18 - zhcxh
+- name: 🇸🇪 SE 06 - zhcxh
   type: vless
   server: 104.21.84.217
   port: 443
@@ -193,86 +57,29 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
-- name: 🇸🇪 SE 19 - zhcxh
+- name: 🇸🇪 SE 07 - zhcxh
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇸🇪 SE 08 - zhcxh
   type: ss
-  server: 138.199.55.243
+  server: 151.247.88.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 20 - zhcxh
+- name: 🇸🇪 SE 09 - zhcxh
   type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 21 - zhcxh
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 22 - zhcxh
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 23 - zhcxh
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 24 - zhcxh
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 25 - zhcxh
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 26 - zhcxh
-  type: vmess
-  server: 151.247.88.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 27 - zhcxh
-  type: vmess
-  server: 151.247.88.26
-  port: 1270
+  server: 62.93.166.180
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -294,24 +101,6 @@ proxy-groups:
   - 🇸🇪 SE 07 - zhcxh
   - 🇸🇪 SE 08 - zhcxh
   - 🇸🇪 SE 09 - zhcxh
-  - 🇸🇪 SE 10 - zhcxh
-  - 🇸🇪 SE 11 - zhcxh
-  - 🇸🇪 SE 12 - zhcxh
-  - 🇸🇪 SE 13 - zhcxh
-  - 🇸🇪 SE 14 - zhcxh
-  - 🇸🇪 SE 15 - zhcxh
-  - 🇸🇪 SE 16 - zhcxh
-  - 🇸🇪 SE 17 - zhcxh
-  - 🇸🇪 SE 18 - zhcxh
-  - 🇸🇪 SE 19 - zhcxh
-  - 🇸🇪 SE 20 - zhcxh
-  - 🇸🇪 SE 21 - zhcxh
-  - 🇸🇪 SE 22 - zhcxh
-  - 🇸🇪 SE 23 - zhcxh
-  - 🇸🇪 SE 24 - zhcxh
-  - 🇸🇪 SE 25 - zhcxh
-  - 🇸🇪 SE 26 - zhcxh
-  - 🇸🇪 SE 27 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -326,23 +115,5 @@ proxy-groups:
   - 🇸🇪 SE 07 - zhcxh
   - 🇸🇪 SE 08 - zhcxh
   - 🇸🇪 SE 09 - zhcxh
-  - 🇸🇪 SE 10 - zhcxh
-  - 🇸🇪 SE 11 - zhcxh
-  - 🇸🇪 SE 12 - zhcxh
-  - 🇸🇪 SE 13 - zhcxh
-  - 🇸🇪 SE 14 - zhcxh
-  - 🇸🇪 SE 15 - zhcxh
-  - 🇸🇪 SE 16 - zhcxh
-  - 🇸🇪 SE 17 - zhcxh
-  - 🇸🇪 SE 18 - zhcxh
-  - 🇸🇪 SE 19 - zhcxh
-  - 🇸🇪 SE 20 - zhcxh
-  - 🇸🇪 SE 21 - zhcxh
-  - 🇸🇪 SE 22 - zhcxh
-  - 🇸🇪 SE 23 - zhcxh
-  - 🇸🇪 SE 24 - zhcxh
-  - 🇸🇪 SE 25 - zhcxh
-  - 🇸🇪 SE 26 - zhcxh
-  - 🇸🇪 SE 27 - zhcxh
 rules:
 - MATCH,PROXIES

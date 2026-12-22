@@ -6,24 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 - zhcxh",
-        "🇱🇺 LU 02 - zhcxh",
-        "🇱🇺 LU 03 - zhcxh",
-        "🇱🇺 LU 04 - zhcxh",
-        "🇱🇺 LU 05 - zhcxh",
-        "🇱🇺 LU 06 - zhcxh"
+        "🇱🇺 LU 01 - zhcxh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 - zhcxh",
-        "🇱🇺 LU 02 - zhcxh",
-        "🇱🇺 LU 03 - zhcxh",
-        "🇱🇺 LU 04 - zhcxh",
-        "🇱🇺 LU 05 - zhcxh",
-        "🇱🇺 LU 06 - zhcxh"
+        "🇱🇺 LU 01 - zhcxh"
       ],
       "url": "https://www.google.com/generate_204"
     },
