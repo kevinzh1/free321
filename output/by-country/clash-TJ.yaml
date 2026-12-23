@@ -15,17 +15,69 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇯 TJ 02 - zhcxh
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇯 TJ 03 - zhcxh
+  type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 04 - zhcxh
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇯 TJ 05 - zhcxh
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇯 TJ 01 - zhcxh
+  - 🇹🇯 TJ 02 - zhcxh
+  - 🇹🇯 TJ 03 - zhcxh
+  - 🇹🇯 TJ 04 - zhcxh
+  - 🇹🇯 TJ 05 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇯 TJ 01 - zhcxh
+  - 🇹🇯 TJ 02 - zhcxh
+  - 🇹🇯 TJ 03 - zhcxh
+  - 🇹🇯 TJ 04 - zhcxh
+  - 🇹🇯 TJ 05 - zhcxh
 rules:
 - MATCH,PROXIES
