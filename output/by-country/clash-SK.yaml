@@ -17,39 +17,6 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - zhcxh
   type: vmess
-  server: 178.83.150.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 03 - zhcxh
-  type: vmess
-  server: 217.79.119.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 04 - zhcxh
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 05 - zhcxh
-  type: vmess
   server: 178.83.150.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -66,9 +33,6 @@ proxy-groups:
   - AUTO
   - 🇸🇰 SK 01 - zhcxh
   - 🇸🇰 SK 02 - zhcxh
-  - 🇸🇰 SK 03 - zhcxh
-  - 🇸🇰 SK 04 - zhcxh
-  - 🇸🇰 SK 05 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,8 +40,5 @@ proxy-groups:
   proxies:
   - 🇸🇰 SK 01 - zhcxh
   - 🇸🇰 SK 02 - zhcxh
-  - 🇸🇰 SK 03 - zhcxh
-  - 🇸🇰 SK 04 - zhcxh
-  - 🇸🇰 SK 05 - zhcxh
 rules:
 - MATCH,PROXIES
