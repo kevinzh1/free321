@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇭🇷 HR 01 - zhcxh",
+        "🇭🇷 HR 02 - zhcxh",
+        "🇭🇷 HR 03 - zhcxh",
+        "🇭🇷 HR 04 - zhcxh",
+        "🇭🇷 HR 05 - zhcxh"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇭🇷 HR 01 - zhcxh",
+        "🇭🇷 HR 02 - zhcxh",
+        "🇭🇷 HR 03 - zhcxh",
+        "🇭🇷 HR 04 - zhcxh",
+        "🇭🇷 HR 05 - zhcxh"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
