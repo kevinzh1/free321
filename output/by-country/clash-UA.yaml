@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - zhcxh
-  type: ss
-  server: 178.93.231.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.93.231.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.8
 - name: 🇺🇦 UA 02 - zhcxh
   type: ss
   server: 178.94.237.18
@@ -19,12 +23,59 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 03 - zhcxh
+  type: vmess
+  server: 178.93.231.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.8
+- name: 🇺🇦 UA 04 - zhcxh
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - zhcxh
+  type: vmess
+  server: 178.93.231.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.6
+- name: 🇺🇦 UA 06 - zhcxh
   type: ss
   server: 194.38.23.137
   port: 51348
   cipher: chacha20-ietf-poly1305
   password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
   udp: true
+- name: 🇺🇦 UA 07 - zhcxh
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 08 - zhcxh
+  type: vmess
+  server: 178.93.231.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.231.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +84,11 @@ proxy-groups:
   - 🇺🇦 UA 01 - zhcxh
   - 🇺🇦 UA 02 - zhcxh
   - 🇺🇦 UA 03 - zhcxh
+  - 🇺🇦 UA 04 - zhcxh
+  - 🇺🇦 UA 05 - zhcxh
+  - 🇺🇦 UA 06 - zhcxh
+  - 🇺🇦 UA 07 - zhcxh
+  - 🇺🇦 UA 08 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,5 +97,10 @@ proxy-groups:
   - 🇺🇦 UA 01 - zhcxh
   - 🇺🇦 UA 02 - zhcxh
   - 🇺🇦 UA 03 - zhcxh
+  - 🇺🇦 UA 04 - zhcxh
+  - 🇺🇦 UA 05 - zhcxh
+  - 🇺🇦 UA 06 - zhcxh
+  - 🇺🇦 UA 07 - zhcxh
+  - 🇺🇦 UA 08 - zhcxh
 rules:
 - MATCH,PROXIES
