@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - zhcxh
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 02 - zhcxh
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -22,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 03 - zhcxh
+- name: 🇲🇾 MY 02 - zhcxh
   type: vmess
   server: 151.244.14.17
   port: 1270
@@ -33,14 +26,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇾 MY 03 - zhcxh
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇾 MY 04 - zhcxh
+  type: vmess
+  server: 151.244.14.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.14.8
+- name: 🇲🇾 MY 05 - zhcxh
   type: ss
-  server: 151.244.14.18
+  server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇾 MY 05 - zhcxh
+- name: 🇲🇾 MY 06 - zhcxh
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 07 - zhcxh
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 08 - zhcxh
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 09 - zhcxh
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 10 - zhcxh
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -61,6 +112,11 @@ proxy-groups:
   - 🇲🇾 MY 03 - zhcxh
   - 🇲🇾 MY 04 - zhcxh
   - 🇲🇾 MY 05 - zhcxh
+  - 🇲🇾 MY 06 - zhcxh
+  - 🇲🇾 MY 07 - zhcxh
+  - 🇲🇾 MY 08 - zhcxh
+  - 🇲🇾 MY 09 - zhcxh
+  - 🇲🇾 MY 10 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +127,10 @@ proxy-groups:
   - 🇲🇾 MY 03 - zhcxh
   - 🇲🇾 MY 04 - zhcxh
   - 🇲🇾 MY 05 - zhcxh
+  - 🇲🇾 MY 06 - zhcxh
+  - 🇲🇾 MY 07 - zhcxh
+  - 🇲🇾 MY 08 - zhcxh
+  - 🇲🇾 MY 09 - zhcxh
+  - 🇲🇾 MY 10 - zhcxh
 rules:
 - MATCH,PROXIES
