@@ -25,15 +25,6 @@ proxies:
   skip-cert-verify: true
   servername: 91.146.124.8
 - name: 🇨🇿 CZ 03 - zhcxh
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 04 - zhcxh
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -48,7 +39,6 @@ proxy-groups:
   - 🇨🇿 CZ 01 - zhcxh
   - 🇨🇿 CZ 02 - zhcxh
   - 🇨🇿 CZ 03 - zhcxh
-  - 🇨🇿 CZ 04 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,6 +47,5 @@ proxy-groups:
   - 🇨🇿 CZ 01 - zhcxh
   - 🇨🇿 CZ 02 - zhcxh
   - 🇨🇿 CZ 03 - zhcxh
-  - 🇨🇿 CZ 04 - zhcxh
 rules:
 - MATCH,PROXIES

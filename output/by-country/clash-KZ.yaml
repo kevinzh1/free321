@@ -6,15 +6,19 @@ log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - zhcxh
   type: vmess
-  server: 136.176.125.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
 - name: 🇰🇿 KZ 02 - zhcxh
   type: ss
   server: 136.176.125.9
@@ -24,15 +28,15 @@ proxies:
   udp: true
 - name: 🇰🇿 KZ 03 - zhcxh
   type: vmess
-  server: 136.176.125.8
-  port: 1270
+  server: 136.176.125.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇰🇿 KZ 04 - zhcxh
   type: vmess
   server: 136.176.125.8
@@ -43,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.125.8
+  servername: xmfhlpy.com
 - name: 🇰🇿 KZ 05 - zhcxh
   type: vmess
   server: 89.44.193.52
@@ -60,17 +64,6 @@ proxies:
     path: /7788/secret
     headers:
       Host: ''
-- name: 🇰🇿 KZ 06 - zhcxh
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.125.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,7 +74,6 @@ proxy-groups:
   - 🇰🇿 KZ 03 - zhcxh
   - 🇰🇿 KZ 04 - zhcxh
   - 🇰🇿 KZ 05 - zhcxh
-  - 🇰🇿 KZ 06 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,6 +84,5 @@ proxy-groups:
   - 🇰🇿 KZ 03 - zhcxh
   - 🇰🇿 KZ 04 - zhcxh
   - 🇰🇿 KZ 05 - zhcxh
-  - 🇰🇿 KZ 06 - zhcxh
 rules:
 - MATCH,PROXIES
