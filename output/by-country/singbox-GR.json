@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - zhcxh"
+        "🇬🇷 GR 01 - zhcxh",
+        "🇬🇷 GR 02 - zhcxh",
+        "🇬🇷 GR 03 - zhcxh",
+        "🇬🇷 GR 04 - zhcxh",
+        "🇬🇷 GR 05 - zhcxh"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - zhcxh"
+        "🇬🇷 GR 01 - zhcxh",
+        "🇬🇷 GR 02 - zhcxh",
+        "🇬🇷 GR 03 - zhcxh",
+        "🇬🇷 GR 04 - zhcxh",
+        "🇬🇷 GR 05 - zhcxh"
       ],
       "url": "https://www.google.com/generate_204"
     },
