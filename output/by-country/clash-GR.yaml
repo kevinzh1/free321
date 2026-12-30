@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.179.17
+  servername: ''
 - name: 🇬🇷 GR 04 - zhcxh
   type: vmess
   server: 82.47.179.17
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.179.17
 - name: 🇬🇷 GR 05 - zhcxh
   type: vmess
   server: 82.47.179.24
