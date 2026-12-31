@@ -28,6 +28,17 @@ proxies:
   servername: ''
 - name: 🇷🇸 RS 03 - zhcxh
   type: vmess
+  server: 87.86.210.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇷🇸 RS 04 - zhcxh
+  type: vmess
   server: 87.86.210.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,9 +48,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇸 RS 04 - zhcxh
+- name: 🇷🇸 RS 05 - zhcxh
   type: vmess
   server: 87.86.210.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇸 RS 06 - zhcxh
+  type: vmess
+  server: 87.86.210.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -57,6 +79,8 @@ proxy-groups:
   - 🇷🇸 RS 02 - zhcxh
   - 🇷🇸 RS 03 - zhcxh
   - 🇷🇸 RS 04 - zhcxh
+  - 🇷🇸 RS 05 - zhcxh
+  - 🇷🇸 RS 06 - zhcxh
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +90,7 @@ proxy-groups:
   - 🇷🇸 RS 02 - zhcxh
   - 🇷🇸 RS 03 - zhcxh
   - 🇷🇸 RS 04 - zhcxh
+  - 🇷🇸 RS 05 - zhcxh
+  - 🇷🇸 RS 06 - zhcxh
 rules:
 - MATCH,PROXIES
